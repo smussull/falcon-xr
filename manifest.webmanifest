@@ -1,0 +1,16 @@
+{
+  "name": "Halcón peregrino · realidad mixta",
+  "short_name": "Halcón",
+  "description": "Cetrería en realidad mixta con un halcón peregrino (Falco peregrinus) para Meta Quest 3.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#101214",
+  "theme_color": "#101214",
+  "lang": "es",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

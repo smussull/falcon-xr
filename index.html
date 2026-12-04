@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+  <title>Halcón peregrino · realidad mixta</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+  <meta name="theme-color" content="#262b35" />
+  <style>:root{--bg:#4e5765;--bg2:#3d4450;--card:#262b35;--field:#2e3440;--line:#ffffff10;--mint:#4fe3c1;--mint-dk:#2b6f63;--text:#e3e8ef;--muted:#8b94a3;--ink:#1c212a;--ar:"Noto Sans Arabic", "Geeza Pro", "Segoe UI", Tahoma, sans-serif}html,body{background:var(--bg);height:100%;color:var(--text);margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;overflow:hidden}canvas{display:block}.en{color:var(--text);display:block}.ar{color:var(--mint);font-family:var(--ar);direction:rtl;display:block}.ar:empty{display:none}#overlay{background:radial-gradient(ellipse at 50% 35%, var(--bg) 0%, var(--bg2) 85%);justify-content:center;align-items:center;padding:24px;display:flex;position:fixed;inset:0}.card{box-sizing:border-box;background:var(--card);text-align:center;border-radius:18px;flex-direction:column;gap:22px;width:min(520px,100%);padding:40px 36px 30px;display:flex;box-shadow:0 24px 60px #0000004d,inset 0 2px #ffffff08}.brand{letter-spacing:.32em;text-transform:uppercase;color:var(--mint);font-size:12px;font-weight:600}h1{letter-spacing:.01em;margin:0;font-size:clamp(30px,5vw,40px);font-weight:500;line-height:1.2}h1 .ar{margin-top:6px;font-size:.82em;font-weight:500}.sub{font-size:15px;line-height:1.5}.sub .en,#status .en,#offline .en{color:var(--muted)}.field{background:var(--field);border-radius:12px;padding:16px 20px;font-size:15px;line-height:1.5}.field .ar{margin-top:6px;font-size:15px}.progress{background:#1d2129;border-radius:999px;height:10px;display:flex;overflow:hidden}#bar{background:var(--mint);border-radius:999px;width:0;height:100%;transition:width .25s}button{font:inherit;cursor:pointer;border:0;border-radius:12px;flex-direction:column;align-items:center;gap:4px;padding:16px 20px;transition:filter .15s,transform .15s;display:flex}button:hover{filter:brightness(1.08)}button:active{transform:translateY(1px)}button .en{letter-spacing:.14em;text-transform:uppercase;font-size:14px;font-weight:700}button .ar{font-size:15px;font-weight:600}button.primary{background:var(--mint);box-shadow:0 10px 26px #4fe3c133}button.primary .en{color:var(--ink)}button.primary .ar{color:#0f4f43}button.secondary{background:#1f242d}button.secondary .en{color:var(--mint)}button.secondary .ar{color:var(--text);opacity:.75}#offline{letter-spacing:.04em;min-height:1em;font-size:12px}#offline.ok .en{color:var(--mint)}#offline.ok .ar{color:var(--text);opacity:.7}#hud,#help{color:#aab3c0;pointer-events:none;background:#262b35e6;border-radius:12px;padding:10px 12px;font:12px/1.5 ui-monospace,Menlo,monospace;position:fixed;left:12px;box-shadow:0 8px 22px #00000040}#hud{white-space:pre;top:12px}#help{max-width:70vw;bottom:12px}</style>
+  <script type="module" crossorigin src="./assets/index-DX_hbxkX.js"></script>
+</head>
+<body>
+  <div id="overlay">
+    <main class="card">
+      <div class="brand">Falco peregrinus</div>
+      <h1><span class="en" data-t="title"></span><span class="ar" data-t="title"></span></h1>
+      <div class="sub"><span class="en" data-t="subtitle"></span><span class="ar" data-t="subtitle"></span></div>
+      <div id="status" class="field"><span class="en"></span><span class="ar"></span></div>
+      <div class="progress"><div id="bar"></div></div>
+      <button id="enterXR" class="primary" style="display:none"><span class="en" data-t="enterXR"></span><span class="ar" data-t="enterXR"></span></button>
+      <button id="enterDesk" class="secondary" style="display:none"><span class="en" data-t="enterDesk"></span><span class="ar" data-t="enterDesk"></span></button>
+      <div id="offline"><span class="en"></span><span class="ar"></span></div>
+    </main>
+  </div>
+  <div id="hud" style="display:none"></div>
+  <div id="help" style="display:none">arrastrar: mirar · WASD: moverse · H: brazo izquierdo extendido / bajado · M: mover la mano (soltar al halcón) · Q/E: girar el puño · K: acariciar la cabeza · J: manotazo · T: velocidad ×4 · U: palma derecha arriba (menú; clic en los botones) · P: señalar con el índice (mantener quieto: ir allí · al cielo: picado) · V: desierto ⇄ sala · N: otro paisaje · 1: animaciones usadas (consola)</div>
+</body>
+</html>
